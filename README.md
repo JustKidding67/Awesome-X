@@ -1,3 +1,4 @@
+![Awesome-X banner](assets/banner.png)
 # Awesome-X
 
 ## INTRODUCTION
