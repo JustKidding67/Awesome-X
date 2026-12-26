@@ -1,0 +1,42 @@
+# .github/workflows/links.yml
+name: Link report
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # every Monday at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run lychee link checker
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --max-retries 3
+            --timeout 20
+            --exclude-all-private
+            'README.md awesome.md CONTRIBUTING.md CODE_OF_CONDUCT.md'
+          # Never fail the run - we report via issue instead
+          fail: false
+          output: /tmp/lychee/out.md
+
+      - name: Create issue with report
+        if: env.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "🔗 Weekly link report: dead links found"
+          content-filepath: /tmp/lychee/out.md
+          labels: |
+            broken-links
+          # Reuse the same issue every week instead of piling up new ones
+          issue-number: 1
