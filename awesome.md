@@ -55,7 +55,7 @@ request — see [CONTRIBUTING.md](CONTRIBUTING.md) for how we review and what we
 look for.
 
 ### 6. Share freely 📄
-This list is licensed under [CC0 1.0](LICENSE): copy it, remix it, build on it.
+This list is licensed under [MIT](LICENSE): copy it, remix it, build on it.
 A curation only has value if people can actually use it.
 
 ### 7. Disagree well 🗣️
