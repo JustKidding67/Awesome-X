@@ -1,8 +1,6 @@
 ![Awesome-X banner](assets/banner.png)
 # Awesome-X
-<p align="center">
-  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-</p>
+
 ## INTRODUCTION
 
 > "I hear and I forget. I see and I remember. I do and I understand." — Confucius
@@ -12,6 +10,10 @@ Welcome to Awesome-X, a curated collection of the finest lists, tools, and resou
 Contributions are what make this list awesome — if you know a gem that belongs here, please open a PR! Check the [contributing guidelines](CONTRIBUTING.md) to get started. Everyone is welcome. 🎉
 
 awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-tools 🛠️  learning 🎓
+
+<p align="center">
+  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
+</p>
 
 [What is Awesome-X](awesome.md) | [Contributing](CONTRIBUTING.md) | [License](LICENSE) 
 
