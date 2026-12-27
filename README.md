@@ -11,10 +11,6 @@ Contributions are what make this list awesome — if you know a gem that belongs
 
 awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-tools 🛠️  learning 🎓
 
-<p align="center">
-  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
-</p>
-
 [What is Awesome-X](awesome.md) | [Contributing](CONTRIBUTING.md) | [License](LICENSE) 
 
 🌐 **[Visit the Awesome-X landing page](https://justkidding67.github.io/Awesome-X/)**
