@@ -1,6 +1,8 @@
 ![Awesome-X banner](assets/banner.png)
 # Awesome-X
-
+<p align="center">
+  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome"></a>
+</p>
 ## INTRODUCTION
 
 > "I hear and I forget. I see and I remember. I do and I understand." — Confucius
