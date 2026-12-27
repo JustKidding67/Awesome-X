@@ -42,7 +42,7 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Events](#events)
 - [Testing](#testing)
 - [Miscellaneous](#miscellaneous)
-- [Related](#related))
+- [Related](#related)
 
 ## Platforms
 
