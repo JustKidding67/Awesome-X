@@ -21,9 +21,12 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Programming Languages](#programming-languages)
 - [Front-End Development](#front-end-development)
 - [Back-End Development](#back-end-development)
+- [Cloud and DevOps](#cloud-and-devops)
 - [Computer Science](#computer-science)
+- [AI Tools](#ai-tools)
 - [Big Data](#big-data)
 - [Theory](#theory)
+- [Science](#science)
 - [Books](#books)
 - [Editors](#editors)
 - [Gaming](#gaming)
@@ -31,7 +34,9 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Entertainment](#entertainment)
 - [Databases](#databases)
 - [Media](#media)
+- [Design](#design)
 - [Learn](#learn)
+- [Writing and Documentation](#writing-and-documentation)
 - [Security](#security)
 - [Content Management Systems](#content-management-systems)
 - [Hardware](#hardware)
@@ -42,6 +47,7 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Health and Social Science](#health-and-social-science)
 - [Events](#events)
 - [Testing](#testing)
+- [Open Source](#open-source)
 - [Miscellaneous](#miscellaneous)
 - [Related](#related)
 
@@ -57,6 +63,11 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Amazon Web Services](https://github.com/donnemartin/awesome-aws#readme) - Cloud computing platform and services.
 - [Cloudflare](https://github.com/irazasyed/awesome-cloudflare#readme) - CDN, DNS and security.
 - [Home Assistant](https://github.com/frenck/awesome-home-assistant#readme) - Open source home automation.
+- [Windows](https://github.com/0pandadev/awesome-windows#readme) - Microsoft’s desktop platform.
+- [.NET](https://github.com/quozd/awesome-dotnet#readme) - Cross-platform developer framework.
+- [JVM](https://github.com/deephacks/awesome-jvm#readme) - Java Virtual Machine ecosystem.
+- [Deno](https://github.com/denolib/awesome-deno#readme) - Secure JavaScript and TypeScript runtime.
+- [Nix](https://github.com/nix-community/awesome-nix#readme) - Reproducible package manager.
 
 ## Programming Languages
 
@@ -70,6 +81,14 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [C/C++](https://github.com/fffaraz/awesome-cpp#readme) - Systems and embedded programming.
 - [PHP](https://github.com/ziadoz/awesome-php#readme) - Server-side scripting language.
 - [Ruby](https://github.com/markets/awesome-ruby#readme) - Dynamic language built for developer happiness.
+- [Haskell](https://github.com/krispo/awesome-haskell#readme) - Purely functional, statically typed language.
+- [Scala](https://github.com/lauris/awesome-scala#readme) - Functional and object-oriented JVM language.
+- [Elixir](https://github.com/h4cc/awesome-elixir#readme) - Concurrent functional language on the Erlang VM.
+- [Lua](https://github.com/LewisJEllis/awesome-lua#readme) - Small, embeddable scripting language.
+- [Julia](https://github.com/svaksha/Julia.jl#readme) - Fast language for scientific computing.
+- [Dart](https://github.com/yissachar/awesome-dart#readme) - Client-optimized language behind Flutter.
+- [Clojure](https://github.com/razum2um/awesome-clojure#readme) - Lisp on the JVM.
+- [R](https://github.com/qinwf/awesome-R#readme) - Statistical computing and graphics.
 
 ## Front-End Development
 
@@ -82,6 +101,13 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Tailwind CSS](https://github.com/aniftyco/awesome-tailwindcss#readme) - Utility-first CSS framework.
 - [Web Accessibility](https://github.com/brunopulis/awesome-a11y#readme) - Building the web for everyone.
 - [WebAssembly](https://github.com/mbasso/awesome-wasm#readme) - Portable binary format for the web.
+- [Web Components](https://github.com/web-padawan/awesome-web-components#readme) - Native reusable HTML elements.
+- [Sass](https://github.com/Famolus/awesome-sass#readme) - CSS extension language.
+- [Redux](https://github.com/brillout/awesome-redux#readme) - Predictable state container.
+- [Storybook](https://github.com/lauthieb/awesome-storybook#readme) - Build UI components in isolation.
+- [Progressive Web Apps](https://github.com/TalAter/awesome-progressive-web-apps#readme) - Web apps that feel native.
+- [WebGL](https://github.com/sjfricke/awesome-webgl#readme) - 3D graphics in the browser.
+- [WebGPU](https://github.com/mikbry/awesome-webgpu#readme) - Next-generation web graphics and compute.
 
 ## Back-End Development
 
@@ -94,6 +120,22 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Rails](https://github.com/gramantin/awesome-rails#readme) - Ruby web framework.
 - [nginx](https://github.com/fcambus/nginx-resources#readme) - Web server.
 - [Serverless](https://github.com/pmuens/awesome-serverless#readme) - Architectures without managing servers.
+- [Vagrant](https://github.com/iJackUA/awesome-vagrant#readme) - Reproducible development environments.
+- [Symfony](https://github.com/sitepoint-editors/awesome-symfony#readme) - PHP framework.
+- [Dash](https://github.com/ucg8j/awesome-dash#readme) - Python framework for data apps.
+- [Slim](https://github.com/nekofar/awesome-slim#readme) - PHP micro framework.
+- [OpenTofu](https://github.com/virtualroot/awesome-opentofu#readme) - Open-source infrastructure as code.
+- [IAM](https://github.com/kdeldycke/awesome-iam#readme) - Identity and access management.
+
+## Cloud and DevOps
+
+- [DigitalOcean](https://github.com/jonleibowitz/awesome-digitalocean#readme) - Cloud infrastructure for developers.
+- [Firebase](https://github.com/jthegedus/awesome-firebase#readme) - Google’s app development platform.
+- [Heroku](https://github.com/ianstormtaylor/awesome-heroku#readme) - Platform for deploying apps.
+- [Ansible](https://github.com/ansible-community/awesome-ansible#readme) - Agentless IT automation.
+- [Prometheus](https://github.com/roaldnefs/awesome-prometheus#readme) - Monitoring and alerting.
+- [Site Reliability Engineering](https://github.com/dastergon/awesome-sre#readme) - Running reliable production systems.
+- [Continuous Integration and Continuous Delivery](https://github.com/cicdops/awesome-ciandcd#readme) - Automate builds and releases.
 
 ## Computer Science
 
@@ -105,6 +147,15 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision#readme) - Teaching machines to see.
 - [Generative AI](https://github.com/steven2358/awesome-generative-ai#readme) - Models that create text, image, and audio.
 - [Quantum Computing](https://github.com/desireevl/awesome-quantum-computing#readme) - Computing with qubits and quantum mechanics.
+
+## AI Tools
+
+- [ChatGPT](https://github.com/sindresorhus/awesome-chatgpt#readme) - OpenAI’s chat assistant.
+- [Claude Code](https://github.com/hesreallyhim/awesome-claude-code#readme) - Anthropic’s agentic coding tool.
+- [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli#readme) - Google’s terminal AI agent.
+- [Copilot Agents](https://github.com/Code-and-Sorts/awesome-copilot-agents#readme) - Agents for GitHub Copilot.
+- [Whisper](https://github.com/sindresorhus/awesome-whisper#readme) - Open-source speech recognition.
+- [Conversational AI](https://github.com/jyguyomarch/awesome-conversational-ai#readme) - Chatbots and voice assistants.
 
 ## Big Data
 
@@ -121,6 +172,15 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence#readme) - AI research, books, and courses.
 - [Competitive Programming](https://github.com/lnishan/awesome-competitive-programming#readme) - Training for coding contests.
 - [Math](https://github.com/rossant/awesome-math#readme) - Mathematics for learners and researchers.
+
+## Science
+
+- [Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics#readme) - Computing for biological data.
+- [Scientific Computing](https://github.com/nschloe/awesome-scientific-computing#readme) - Numerical methods and simulation.
+- [HPC](https://github.com/dstdev/awesome-hpc#readme) - High-performance computing.
+- [Citizen Science](https://github.com/dylanrees/citizen-science#readme) - Public participation in research.
+- [OpenStreetMap](https://github.com/osmlab/awesome-openstreetmap#readme) - Open map data of the world.
+- [Astrophotography](https://github.com/lunohodov/awesome-astrophotography#readme) - Photographing the night sky.
 
 ## Books
 
@@ -142,9 +202,14 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Game Development](https://github.com/ellisonleao/magictools#readme) - Tools, engines, and resources for making games.
 - [Godot](https://godotengine.org) - Game engine.
 - [Open Source Games](https://github.com/bobeff/open-source-games) - Free and open source games.
-- Chess - The classic board game of strategy.
-- Minecraft - Block-based sandbox game.
-- Roblox - Platform for playing and creating games.
+- [Chess](https://github.com/hkirat/awesome-chess#readme) - The classic board game of strategy.
+- [Minecraft](https://github.com/bs-community/awesome-minecraft#readme) - Block-based sandbox game.
+- [Roblox](https://github.com/awesome-roblox/awesome-roblox#readme) - Platform for playing and creating games.
+- [PICO-8](https://github.com/pico-8/awesome-PICO-8#readme) - Fantasy console for tiny games.
+- [LÖVE](https://github.com/love2d-community/awesome-love2d#readme) - 2D game framework for Lua.
+- [CHIP-8](https://github.com/tobiasvl/awesome-chip-8#readme) - Classic virtual machine for emulator builders.
+- [Game Engine Development](https://github.com/stevinz/awesome-game-engine-dev#readme) - Build your own engine.
+- [Learn Gamedev](https://github.com/notpresident35/awesome-learn-gamedev#readme) - Start making games.
 
 ## Development Environment
 
@@ -161,8 +226,8 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Science Fiction](https://github.com/sindresorhus/awesome-scifi#readme) - Sci-fi books, films, and series.
 - [Fantasy](https://github.com/RinzlerV25/awesome-fantasy) - Fantasy fiction across media.
 - [Podcasts](https://github.com/rShetty/awesome-podcasts#readme) - Shows for developers and makers.
-- Email Newsletters - Stay sharp in your inbox.
-- IT Quotes - Wisdom from the industry.
+- [Email Newsletters](https://github.com/zudochkin/awesome-newsletters#readme) - Stay sharp in your inbox.
+- [IT Quotes](https://github.com/victorlaerte/awesome-it-quotes#readme) - Wisdom from the industry.
 
 ## Databases
 
@@ -172,6 +237,11 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Neo4j](https://github.com/neueda/awesome-neo4j#readme) - Graph database.
 - [Supabase](https://supabase.com) - Open-source Firebase alternative.
 - [Database Tools](https://github.com/mgramin/awesome-db-tools#readme) - GUIs, migration, and monitoring tools.
+- [CouchDB](https://github.com/quangv/awesome-couchdb#readme) - Document database that syncs.
+- [InfluxDB](https://github.com/mark-rushakoff/awesome-influxdb#readme) - Time series database.
+- [SQLAlchemy](https://github.com/dahlia/awesome-sqlalchemy#readme) - Python SQL toolkit and ORM.
+- [PocketBase](https://github.com/benallfree/awesome-pocketbase#readme) - Open-source backend in one file.
+- [Neon](https://github.com/tyaga001/awesome-neon#readme) - Serverless Postgres.
 
 ## Media
 
@@ -182,6 +252,15 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Icons](https://github.com/notlmn/awesome-icons#readme) - Icon sets for any project.
 - [Pixel Art](https://github.com/Siilwyn/awesome-pixel-art#readme) - Tools and inspiration for pixel art.
 
+## Design
+
+- [Design Systems](https://github.com/klaufel/awesome-design-systems#readme) - Shared UI components and rules.
+- [Web Design](https://github.com/nicolesaidy/awesome-web-design#readme) - Resources for designing sites.
+- [Design Principles](https://github.com/robinstickel/awesome-design-principles#readme) - Guidance for better decisions.
+- [Web Typography](https://github.com/deanhume/typography#readme) - Type on the web.
+- [Material Design](https://github.com/sachin1092/awesome-material#readme) - Google’s design language.
+- [SVG](https://github.com/willianjusten/awesome-svg#readme) - Scalable vector graphics.
+
 ## Learn
 
 - [Learn to Program](https://github.com/karlhorky/learn-to-program#readme) - Foundations for future developers.
@@ -190,6 +269,19 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Roadmaps](https://github.com/kamranahmedse/developer-roadmap) - Routes to improve your skills.
 - [Tech Videos](https://github.com/lucasviola/awesome-tech-videos#readme) - Talks and screencasts worth watching.
 - [Hackathon](https://github.com/dbsystel/HackathonToolbox) - Tools and tips for hackathons.
+- [Speaking](https://github.com/matteofigus/awesome-speaking#readme) - Giving technical talks.
+- [Certificates](https://github.com/PanXProject/awesome-certificates#readme) - Free courses with certificates.
+- [YouTubers](https://github.com/JoseDeFreitas/awesome-youtubers#readme) - Developer channels worth following.
+- [Product Management](https://github.com/dend/awesome-product-management#readme) - Learning to build the right thing.
+
+## Writing and Documentation
+
+- [Scientific Writing](https://github.com/writing-resources/awesome-scientific-writing#readme) - Writing clear research.
+- [LaTeX](https://github.com/egeerardyn/awesome-LaTeX#readme) - Typesetting system.
+- [Quarto](https://github.com/mcanouil/awesome-quarto#readme) - Scientific and technical publishing.
+- [Read the Docs](https://github.com/readthedocs-examples/awesome-read-the-docs#readme) - Documentation hosting.
+- [Translations](https://github.com/mbiesiad/awesome-translations#readme) - Localizing projects.
+- [Naming](https://github.com/gruhn/awesome-naming#readme) - Choosing good names.
 
 ## Security
 
@@ -200,6 +292,11 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Web Security](https://github.com/qazbnm456/awesome-web-security#readme) - Securing web apps and browsers.
 - [Incident Response](https://github.com/meirwah/awesome-incident-response#readme) - Handling security incidents.
 - [DevSecOps](https://github.com/devsecops/awesome-devsecops#readme) - Security across the delivery pipeline.
+- [Hacking](https://github.com/carpedm20/awesome-hacking#readme) - Penetration testing tutorials and tools.
+- [Fuzzing](https://github.com/cpuu/awesome-fuzzing#readme) - Automated testing with random input.
+- [Honeypots](https://github.com/paralax/awesome-honeypots#readme) - Decoy systems for catching attackers.
+- [Prompt Injection](https://github.com/FonduAI/awesome-prompt-injection#readme) - Attacks on language model apps.
+- [GDPR](https://github.com/bakke92/awesome-gdpr#readme) - European data protection rules.
 
 ## Content Management Systems
 
@@ -213,14 +310,14 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 
 - [Robotics](https://github.com/kiloreux/awesome-robotics#readme) - Building machines that move.
 - [Internet of Things](https://github.com/HQarroum/awesome-iot#readme) - Connected devices and platforms.
-- Electronics - For engineers and hobbyists.
-- Open Hardware - Open source hardware projects.
+- [Electronics](https://github.com/kitspace/awesome-electronics#readme) - For engineers and hobbyists.
+- [Open Hardware](https://github.com/delftopenhardware/awesome-open-hardware#readme) - Open source hardware projects.
 - [LIDAR](https://github.com/szenergy/awesome-lidar#readme) - Light-based sensing and mapping.
 
 ## Business
 
 - [Open Companies](https://github.com/opencompany/awesome-open-company#readme) - Building transparent businesses.
-- OKR Methodology - Objectives and key results.
+- [OKR Methodology](https://github.com/domenicosolazzo/awesome-okr#readme) - Objectives and key results.
 - [Indie](https://github.com/mezod/awesome-indie#readme) - Independent developer businesses.
 - [Wardley Maps](https://github.com/wardley-maps-community/awesome-wardley-maps) - Strategy mapping technique.
 - [Billing](https://github.com/kdeldycke/awesome-billing#readme) - Payments, pricing, and invoicing.
@@ -230,14 +327,14 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Remote Jobs](https://github.com/lukasz-madon/awesome-remote-job#readme) - Working from anywhere.
 - [Productivity](https://github.com/jyguyomarch/awesome-productivity#readme) - Tools and methods to get things done.
 - [Niche Job Boards](https://github.com/travishorn/awesome-niche-job-boards#readme) - Specialized places to hire and be hired.
-- Code Review - Better reviews, better code.
+- [Code Review](https://github.com/joho/awesome-code-review#readme) - Better reviews, better code.
 - [Slack](https://github.com/matiassingers/awesome-slack) - Team collaboration.
 
 ## Networking
 
 - [PCAPTools](https://github.com/caesar0301/awesome-pcaptools#readme) - Packet capture and analysis.
 - [Real-Time Communications](https://github.com/rtckit/awesome-rtc) - WebRTC, SIP, and friends.
-- SNMP - Network monitoring protocol.
+- [SNMP](https://github.com/eozer/awesome-snmp#readme) - Network monitoring protocol.
 - [Scapy](https://scapy.net) - Python packet manipulation.
 - [Cilium](https://cilium.io) - eBPF-based networking and security.
 
@@ -251,8 +348,8 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 
 ## Health and Social Science
 
-- Healthcare - Open source healthcare software.
-- Mental Health - Tech for mental wellbeing.
+- [Healthcare](https://github.com/kakoni/awesome-healthcare#readme) - Open source healthcare software.
+- [Mental Health](https://github.com/dreamingechoes/awesome-mental-health#readme) - Tech for mental wellbeing.
 - [Neuroscience](https://github.com/analyticalmonk/awesome-neuroscience) - Brain and nervous system research.
 - [Diversity](https://github.com/folkswhocode/awesome-diversity) - Inclusion in tech.
 - [Digital Humanities](https://github.com/dh-tech/awesome-digital-humanities) - Computing meets humanities.
@@ -271,6 +368,17 @@ awesome 🌟  awesome-list 📋  curated-list 🔖  resources 📚  developer-to
 - [Appium](https://github.com/SrinivasanTarget/awesome-appium#readme) - Mobile app automation.
 - [k6](https://k6.io) - Load testing.
 - [JMeter](https://jmeter.apache.org) - Performance testing tool.
+- [Visual Regression Testing](https://github.com/mojoaxel/awesome-regression-testing#readme) - Catch unintended visual changes.
+- [Gatling](https://github.com/aliesbelik/awesome-gatling#readme) - Load testing as code.
+- [TAP](https://github.com/sindresorhus/awesome-tap#readme) - Test Anything Protocol.
+
+## Open Source
+
+- [FOSS for Developers](https://github.com/tvvocold/FOSS-for-Dev#readme) - Free and open-source dev tools.
+- [Open Source Maintainers](https://github.com/nayafia/awesome-maintainers#readme) - Running a project well.
+- [Open Source Supporters](https://github.com/zachflower/awesome-open-source-supporters#readme) - Companies offering free tools to projects.
+- [Free Software](https://github.com/johnjago/awesome-free-software#readme) - Software that respects your freedom.
+- [Open Source Society University](https://github.com/ossu/computer-science#readme) - Self-taught computer science path.
 
 ## Miscellaneous
 
